@@ -32,7 +32,7 @@ To implement Elliptic Curve Cryptography (ECC) for encryption and decryption of 
 13.Display the decrypted original message.
 14.Stop the program.
 
-Program:
+## Program:
 ```
 # Elliptic Curve Cryptography (ECC)
 # Educational example
